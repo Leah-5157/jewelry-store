@@ -1,0 +1,157 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+ input.p-inputtext.p-component{
+  padding-left: "2%"!important;
+  margin-left: "2%";
+  
+}
+.myIconTrash{
+background-color: #282c34;
+color: red;
+border-color: red;
+}
+.myIconUpdate{
+background-color: #282c34;
+color: lightskyblue;
+border-color: lightblue;
+}
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+.ppppp{
+  padding-top: 10%;
+}
+.App-link {
+  color: #61dafb !important;
+}
+.my{
+  padding-top: 7%;
+}
+.new-button-wrapper {
+  position: fixed;
+  top: 19%;
+  left: 2%;
+  z-index: 999; 
+}
+.textAlign{
+  text-align: center;
+}
+.adminProduct{
+  font-size: 3vh;
+  padding-right: 0%;
+  margin-right: 0%;
+}
+.myColor{
+  background-color: pink !important;
+  border-color: palevioletred;
+}
+ /* button:focus{
+  background-color: pink !important;
+  border-color: palevioletred;
+}  */
+ button.p-button.p-button-icon-only.p-highlight{
+  background-color: pink !important;
+  border-color: palevioletred;
+}
+button.p-button.p-button-icon-only.p-highlight:focus{
+  background-color: pink !important;
+  border-color: palevioletred;
+  box-shadow: pink;
+} 
+ div.p-toast-message{
+  background-color: pink;
+  opacity: 0.9;
+  color: black;
+} 
+ .p-toast .p-toast-message .p-toast-message-success{
+  border-bottom-color:pink ;
+  border-left-color:pink ;
+  border-right-color:pink ;
+} 
+ div.p-toast-message .p-toast-message-success.p-toast-message-enter-done{
+  background-color: palevioletred;
+  border-bottom-color:pink ;
+  border-left-color:pink ;
+  border-right-color:pink ;
+
+} 
+ .register:hover{
+  border-color: #ffc0cb;
+}
+.register:focus{
+  box-shadow:0 0 0 0.2rem #ffc0cb;
+  border-color: pink;
+}
+.buttonRegister{
+  background-color: pink;
+  color: black;
+}
+.buttonRegister:focus{
+  box-shadow:0 0 0 0.2rem black;
+  border-color: black;
+}
+.myPadding{
+  padding-top: 12% !important
+
+}
+div.card{
+  padding-top: 6%;
+}
+div.flex.justify-content-end.my{
+  padding-top: 2%;
+}
+.myColor:focus{
+  box-shadow:0 0 0 0.2rem pink;
+  border-color: pink;
+}
+div.p-menubar.p-component{
+  padding-top: 0%;
+}
+td{
+  width: 20%;
+}
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} 
+.p-inputtext:enabled:hover {
+  border-color: #ffc0cb;
+}
+.p-inputtext:enabled:focus {
+  box-shadow:0 0 0 0.2rem #ffc0cb;
+  border-color: pink;
+
+}
+.p-orderlist-controls{
+  display: none;
+
+}
+.p-orderlist-list{
+  height: 100000px;
+  margin-bottom: 0%;
+  padding-bottom: 0%;
+  bottom: 0%;
+}
